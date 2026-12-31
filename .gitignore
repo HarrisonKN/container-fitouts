@@ -11,6 +11,15 @@ node_modules
 dist
 dist-ssr
 *.local
+.netlify
+
+# Local capture browsers, screenshots, and Blender working files
+.capture-chrome/
+.capture-chrome-recovery20/
+.page-shots/
+.shot-chrome/
+.taste-skill/
+blender/
 
 # Editor directories and files
 .vscode/*

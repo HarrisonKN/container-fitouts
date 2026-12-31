@@ -1,0 +1,117 @@
+export const FITOUTS = [
+  {
+    id: "contrast",
+    pick: "Top Pick #1",
+    name: "Contrast-Therapy Pod (Sauna + Cold Plunge)",
+    deepName: "10ft Contrast-Therapy Pod (Sauna + Cold Plunge + Shower)",
+    size: "10ft Std",
+    model: "Sell or Hire",
+    rate: "$32k–$42k sale / $950–$1,400 wknd hire",
+    meta: "Permit-exempt 7.3 m² footprint",
+    status: "Best Hybrid",
+    summary:
+      "A 10ft steel and cedar pod with a sauna, a cold plunge, and a shower. The investigation places it as the first build to sell or hire.",
+    detail:
+      "The deep dive describes a used 10ft container, framing, insulation, cedar sauna lining, a 6 kW heater with licensed electrical work, a commercial chiller plunge with plumbing, a glass door, and cladding. It can be sold turnkey or hired for weekends and short stays.",
+    points: [
+      "10ft footprint, listed as permit exempt at 7.3 m² on private land in Victoria",
+      "Sauna, cold plunge, and shower in one pod",
+      "Sell or hire, with weekend hire also named in the shortlist",
+    ],
+    kind: "contrast",
+    length: 2.99,
+    height: 2.59,
+  },
+  {
+    id: "bar",
+    pick: "Top Pick #2",
+    name: "Wedding & Event Pop-Up Bar + Fold-Out Deck",
+    deepName: "20ft Wedding & Event Pop-Up Bar + Fold-Out Deck",
+    size: "20ft Std",
+    model: "Event Hire",
+    rate: "$1,800–$3,200 / weekend (dry hire)",
+    meta: "HR tilt-tray delivery moat",
+    status: "Best Event Hire",
+    summary:
+      "A 20ft event bar with a serving hatch and a fold-out deck, planned for weekend dry hire across Melbourne.",
+    detail:
+      "The deep dive describes a used 20ft container, a gas strut serving hatch, a fold-down deck, a stainless bench, sinks, glass door bar fridges, licensed electrical work, festoon lighting, timber battens, and matte paint. Dry hire is the model named for this unit.",
+    points: [
+      "Fold-out deck and serving hatch for weddings and private events",
+      "Dry hire for a weekend, not a staffed bar service",
+      "Planned for Melbourne, including Yarra Valley and Mornington Peninsula venues",
+    ],
+    kind: "bar",
+    length: 6.06,
+    height: 2.59,
+  },
+  {
+    id: "gym",
+    pick: "Top Pick #3",
+    name: "Backyard Home Gym Pod (Permit-Exempt)",
+    deepName: "10ft Backyard Home Gym Shell",
+    size: "10ft Std",
+    model: "Build-to-Sell",
+    rate: "$21k–$29k turnkey (excl. weights)",
+    meta: "Lowest capital & reg risk",
+    status: "Best First Sale",
+    summary:
+      "A 10ft backyard gym shell with a glass door, lining, rubber floor, power, and climate control. Weights are left to the buyer.",
+    detail:
+      "The deep dive describes a used 10ft container, a glass sliding door, insulation and ply lining, 15 mm rubber gym flooring, licensed electrical work, LEDs, a split system, exterior paint, and battens. The shortlist price excludes weights.",
+    points: [
+      "Sold as a turnkey shell, with the buyer adding the rack and plates",
+      "10ft footprint, the same permit exempt size named for the sauna pod",
+      "Built to sell, not offered here as a hire unit",
+    ],
+    kind: "gym",
+    length: 2.99,
+    height: 2.59,
+  },
+  {
+    id: "recovery",
+    pick: "Top Pick #4",
+    name: "Festival / Sports-Club Recovery Hub",
+    deepName: "20ft Festival / Sports-Club Recovery Hub",
+    size: "20ft HC",
+    model: "B2B Event Hire",
+    rate: "$2,500–$4,500 / event weekend",
+    meta: "B2B recurring calendar",
+    status: "Scale-Up Play",
+    summary:
+      "A 20ft high cube recovery hub with a larger sauna, twin cold plunges, an outdoor deck, and showers.",
+    detail:
+      "The deep dive describes a used 20ft high cube, a 6 person cedar sauna, twin chilled plunges, an outdoor deck, and showers. Hire is aimed at marathons, local footy pre-season camps, CrossFit competitions, and corporate wellness days.",
+    points: [
+      "20ft high cube, taller than a standard container",
+      "Twin plunges and showers for group recovery",
+      "Event hire for clubs, festivals, and corporate days",
+    ],
+    kind: "recovery",
+    length: 6.06,
+    height: 2.9,
+  },
+  {
+    id: "golf",
+    pick: "Top Pick #5 (Niche)",
+    name: "Mobile Golf Simulator (Side-Extension)",
+    deepName: "20ft Fold-Out Mobile Golf Simulator",
+    size: "20ft Mod",
+    model: "Corporate Hire",
+    rate: "$2,200–$3,800 / corporate day",
+    meta: "Blue-ocean overseas gap",
+    status: "High-Ticket Niche",
+    summary:
+      "A 20ft mobile golf bay that opens a side extension, because a standard container is too narrow for a full driver swing.",
+    detail:
+      "The investigation says a standard container internal width of 2.35 m is too narrow for a full driver swing, which needs about 3.0 m. A viable build needs a fold-out side bay or a side awning enclosure, plus a launch monitor, impact screen, projector, turf, and air conditioning.",
+    points: [
+      "Side extension to reach swing width",
+      "Launch monitor, impact screen, projector, turf, and air conditioning",
+      "Corporate day hire, named as a niche rather than a first build",
+    ],
+    kind: "golf",
+    length: 6.06,
+    height: 2.59,
+  },
+];

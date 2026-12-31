@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Container Fit-Outs, Melbourne</title>
+    <meta
+      name="description"
+      content="Five custom shipping container fit-outs planned for Melbourne: a contrast therapy pod, an event bar, a backyard gym, a recovery hub, and a mobile golf bay. Express interest."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content="Container Fit-Outs" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-nav">
+      <a class="nav-mark title-4" href="#yard">Container Fit-Outs</a>
+      <nav class="nav-links" aria-label="Page">
+        <a class="title-5" href="#yard">The five</a>
+        <a class="title-5" href="#interest">Express interest</a>
+      </nav>
+      <a class="btn btn-sm" href="#interest">Express interest</a>
+    </header>
+
+    <main id="content">
+      <section class="yard" id="yard" aria-labelledby="yard-intro">
+        <div class="yard-stage">
+          <canvas id="yard-canvas" aria-hidden="true"></canvas>
+          <p class="yard-fallback body-6" id="yard-fallback" hidden>
+            The yard view needs WebGL. Use Prev and Next to move through the five fit-outs.
+          </p>
+          <button class="line-btn line-btn-prev" type="button" data-step="-1" aria-label="Previous fit-out">
+            <span class="line-btn-line" aria-hidden="true"></span>
+            <span class="caption-4">Prev</span>
+          </button>
+          <button class="line-btn line-btn-next" type="button" data-step="1" aria-label="Next fit-out">
+            <span class="line-btn-line" aria-hidden="true"></span>
+            <span class="caption-4">Next</span>
+          </button>
+        </div>
+
+        <div class="yard-copy">
+          <h1 class="body-3 yard-sub" id="yard-intro">
+            Custom fit-outs we are preparing to build. Move between the five, then tell us which one you want.
+          </h1>
+          <a class="btn" href="#interest">Express interest</a>
+        </div>
+
+        <div class="yard-index" id="yard-notes" aria-live="polite">
+          <button class="notes-toggle" id="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-body">
+            <span class="title-3" id="yard-name">Contrast-Therapy Pod (Sauna + Cold Plunge)</span>
+            <span class="caption-4" id="yard-meta">10ft Std · Sell or Hire</span>
+            <span class="caption-5" id="yard-rate">$32k–$42k sale / $950–$1,400 wknd hire</span>
+            <span class="caption-4 notes-hint" id="notes-hint">Open notes</span>
+          </button>
+          <div class="notes-body" id="notes-body" hidden>
+            <div class="notes-actions">
+              <button class="notes-close title-4" id="notes-close" type="button">Close notes</button>
+              <a class="btn" href="#interest">Express interest</a>
+            </div>
+            <dl class="fitout-meta notes-meta">
+              <div>
+                <dt class="caption-4">Size</dt>
+                <dd class="title-3" id="yard-size">10ft Std</dd>
+              </div>
+              <div>
+                <dt class="caption-4">Model</dt>
+                <dd class="title-3" id="yard-model">Sell or Hire</dd>
+              </div>
+              <div>
+                <dt class="caption-4">Indicative range</dt>
+                <dd class="title-3" id="yard-panel-rate">$32k–$42k sale / $950–$1,400 wknd hire</dd>
+              </div>
+            </dl>
+            <p class="body-6" id="yard-summary">
+              A 10ft steel and cedar pod with a sauna, a cold plunge, and a shower.
+            </p>
+            <ul class="fitout-points" id="yard-points"></ul>
+            <p class="body-6" id="yard-detail"></p>
+            <p class="caption-5 price-note">
+              Ranges are labelled estimates from the December 2026 investigation, in AUD ex GST. A quote confirms the job. No payment is taken on this page.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="interest" id="interest" aria-labelledby="interest-title">
+        <div class="interest-copy">
+          <p class="caption-3">Express interest</p>
+          <h2 class="heading-2" id="interest-title">Tell us which container you want</h2>
+          <p class="body-3">
+            Name the fit-out, the suburb or venue, and whether you want to buy or hire. This note is not sent.
+          </p>
+        </div>
+
+        <form class="interest-form" id="interest-form" novalidate>
+          <label class="field">
+            <span class="caption-3">Name</span>
+            <input class="body-3" name="name" type="text" autocomplete="name" required />
+            <span class="field-error caption-5" data-error-for="name"></span>
+          </label>
+          <label class="field">
+            <span class="caption-3">Email</span>
+            <input class="body-3" name="email" type="email" autocomplete="email" required />
+            <span class="field-error caption-5" data-error-for="email"></span>
+          </label>
+          <label class="field">
+            <span class="caption-3">Fit-out</span>
+            <select class="body-3" name="fitout" id="fitout-select" required></select>
+            <span class="field-error caption-5" data-error-for="fitout"></span>
+          </label>
+          <fieldset class="field">
+            <legend class="caption-3">Buy, hire, or not sure</legend>
+            <div class="choice-row">
+              <label class="choice title-4"><input type="radio" name="intent" value="Buy" required /> Buy</label>
+              <label class="choice title-4"><input type="radio" name="intent" value="Hire" /> Hire</label>
+              <label class="choice title-4"><input type="radio" name="intent" value="Not sure" /> Not sure</label>
+            </div>
+            <span class="field-error caption-5" data-error-for="intent"></span>
+          </fieldset>
+          <label class="field">
+            <span class="caption-3">Suburb or venue</span>
+            <input class="body-3" name="place" type="text" autocomplete="address-level2" required />
+            <span class="field-error caption-5" data-error-for="place"></span>
+          </label>
+          <label class="field">
+            <span class="caption-3">What you need</span>
+            <textarea class="body-3" name="notes" rows="4"></textarea>
+          </label>
+          <button class="btn" type="submit">Express interest</button>
+          <p class="form-status body-6" id="form-status" role="status" hidden></p>
+        </form>
+      </section>
+
+      <section class="steps reveal" id="how" aria-labelledby="how-title">
+        <h2 class="heading-3" id="how-title">How a build starts</h2>
+        <ol class="step-list">
+          <li>
+            <p class="caption-3">01</p>
+            <h3 class="heading-6">Choose a fit-out</h3>
+            <p class="body-6">Use the side controls to move through the five planned containers.</p>
+          </li>
+          <li>
+            <p class="caption-3">02</p>
+            <h3 class="heading-6">Tell us the site</h3>
+            <p class="body-6">Share whether this is a backyard, a venue, or an event, and which fit-out you want.</p>
+          </li>
+          <li>
+            <p class="caption-3">03</p>
+            <h3 class="heading-6">Confirm the job</h3>
+            <p class="body-6">We check access, permits, and the fit-out, then quote. This page does not take a booking fee.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="faq reveal" id="faq" aria-labelledby="faq-title">
+        <h2 class="heading-3" id="faq-title">Questions before you write in</h2>
+        <div class="faq-list">
+          <details>
+            <summary class="title-2">Can a 10ft container sit without a building permit in Victoria?</summary>
+            <p class="body-6">
+              The investigation cites Building Regulations 2018 (Vic), Schedule 3, item 1: a freestanding structure of 10 m² or less can be exempt on private land. A 10ft container is listed at 7.3 m². Confirm with your council or a registered building surveyor before any work.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">Does a 20ft container need a permit?</summary>
+            <p class="body-6">
+              The same note says a 20ft container, listed at 14.8 m², sits above that 10 m² exemption. The event bar, recovery hub, and golf bay are 20ft units.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">Who does the electrical work?</summary>
+            <p class="body-6">
+              Energy Safe Victoria requires mains electrical work by a licensed electrician or Registered Electrical Contractor, with a Certificate of Electrical Safety. Event venues may also ask for current test and tag.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">Why does the golf bay need a side extension?</summary>
+            <p class="body-6">
+              A standard container internal width is given as 2.35 m, which is too narrow for a full driver swing of about 3.0 m. The planned build uses a fold-out side bay.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">Are the prices fixed?</summary>
+            <p class="body-6">
+              No. The figures on this page are indicative ranges from the December 2026 investigation. They are not a quote.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">Where is this based?</summary>
+            <p class="body-6">
+              The plan is based in Airport West and serves Melbourne, including event venues around the Yarra Valley and Mornington Peninsula.
+            </p>
+          </details>
+          <details>
+            <summary class="title-2">What happens after I express interest?</summary>
+            <p class="body-6">
+              Share the fit-out, the place, and whether you want to buy or hire. That note is the starting point for the first builds.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="caption-4">Container Fit-Outs · Melbourne</p>
+      <nav aria-label="Legal">
+        <a class="caption-4" href="/privacy.html">Privacy</a>
+        <a class="caption-4" href="/terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
